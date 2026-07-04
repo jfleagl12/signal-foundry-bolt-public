@@ -1,0 +1,11 @@
+node_modules/
+.npm-cache/
+dist/
+screenshots/
+memory/
+*.log
+.DS_Store
+codex-final.txt
+CODEX_PROMPT.md
+IMPLEMENTATION_REPORT.md
+taste-audit.json
